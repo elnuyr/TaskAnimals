@@ -1,0 +1,14 @@
+C:\Users\nesir\source\repos\TaskAnimals\bin\Debug\net8.0\TaskAnimals.exe
+C:\Users\nesir\source\repos\TaskAnimals\bin\Debug\net8.0\TaskAnimals.deps.json
+C:\Users\nesir\source\repos\TaskAnimals\bin\Debug\net8.0\TaskAnimals.runtimeconfig.json
+C:\Users\nesir\source\repos\TaskAnimals\bin\Debug\net8.0\TaskAnimals.dll
+C:\Users\nesir\source\repos\TaskAnimals\bin\Debug\net8.0\TaskAnimals.pdb
+C:\Users\nesir\source\repos\TaskAnimals\obj\Debug\net8.0\TaskAnimals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nesir\source\repos\TaskAnimals\obj\Debug\net8.0\TaskAnimals.AssemblyInfoInputs.cache
+C:\Users\nesir\source\repos\TaskAnimals\obj\Debug\net8.0\TaskAnimals.AssemblyInfo.cs
+C:\Users\nesir\source\repos\TaskAnimals\obj\Debug\net8.0\TaskAnimals.csproj.CoreCompileInputs.cache
+C:\Users\nesir\source\repos\TaskAnimals\obj\Debug\net8.0\TaskAnimals.dll
+C:\Users\nesir\source\repos\TaskAnimals\obj\Debug\net8.0\refint\TaskAnimals.dll
+C:\Users\nesir\source\repos\TaskAnimals\obj\Debug\net8.0\TaskAnimals.pdb
+C:\Users\nesir\source\repos\TaskAnimals\obj\Debug\net8.0\TaskAnimals.genruntimeconfig.cache
+C:\Users\nesir\source\repos\TaskAnimals\obj\Debug\net8.0\ref\TaskAnimals.dll
